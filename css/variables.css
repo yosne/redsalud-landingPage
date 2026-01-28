@@ -1,0 +1,22 @@
+:root {
+  /* Colores principales*/
+  --primary: #009898;
+  --primary-soft: #78c3a7;
+  --primary-light: #c6e5da;
+
+  /* Fondos */
+  --bg-main: #f6f7f6;
+  --bg-white: #fffeff;
+
+  /* Texto */
+  --text-dark: #1f2d2d;
+  --text-muted: #5f6f73;
+  --text-small: #005f5b;
+
+  --radius: 12px;
+  --radius-sm: 50px;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+
+  /* Layout */
+  --container-width: 1200px;
+}
